@@ -1,0 +1,30 @@
+{
+  "model": "gemini-flash-lite-latest",
+  "n_tasks": 10,
+  "k_rollouts": 3,
+  "total_runs": 30,
+  "accepted_count": 6,
+  "rejected_count": 24,
+  "pass_rate": 0.2,
+  "tasks_with_at_least_one_pass_sft": 4,
+  "tasks_with_both_pass_and_fail_dpo": 3,
+  "tasks_all_pass": 1,
+  "tasks_all_fail": 6,
+  "dpo_pairs_count": 3,
+  "rejection_breakdown": {
+    "Exceeded max_steps": 7,
+    "No JSON object in model output": 5,
+    "Target 2L not reached; final levels=[0, 0, 9]": 1,
+    "Target 2L not reached; final levels=[0, 7, 11]": 1,
+    "Target 9L not reached; final levels=[4, 0, 10]": 1,
+    "Target 12L not reached; final levels=[0, 10, 8]": 1,
+    "Target 12L not reached; final levels=[6, 0, 8]": 1,
+    "Target 5L not reached; final levels=[0, 12, 3]": 1,
+    "Target 5L not reached; final levels=[0, 0, 9]": 1,
+    "Target 5L not reached; final levels=[0, 10, 2]": 1,
+    "Target 8L not reached; final levels=[0, 0, 13]": 1,
+    "Target 2L not reached; final levels=[0, 5, 7]": 1,
+    "Target 8L not reached; final levels=[0, 6, 10]": 1,
+    "Target 8L not reached; final levels=[4, 0, 11]": 1
+  }
+}
